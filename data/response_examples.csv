@@ -1,1 +1,73 @@
-
+reference,response,label
+"A selectively permeable cell membrane controls movement of substances into and out of a cell.","The cell membrane controls what enters and leaves the cell because it is selectively permeable.",strong
+"A selectively permeable cell membrane controls movement of substances into and out of a cell.","The membrane regulates the movement of materials between the cell and its surroundings.",strong
+"A selectively permeable cell membrane controls movement of substances into and out of a cell.","It lets some substances pass and restricts others, maintaining the cell's internal conditions.",strong
+"A selectively permeable cell membrane controls movement of substances into and out of a cell.","It is a boundary that controls exchange with the environment.",strong
+"A selectively permeable cell membrane controls movement of substances into and out of a cell.","The cell membrane is around the cell and controls some movement.",developing
+"A selectively permeable cell membrane controls movement of substances into and out of a cell.","It is the outside layer of a cell.",developing
+"A selectively permeable cell membrane controls movement of substances into and out of a cell.","It helps substances go in and out but I cannot explain how.",developing
+"A selectively permeable cell membrane controls movement of substances into and out of a cell.","The membrane is part of the cell and protects it.",developing
+"A selectively permeable cell membrane controls movement of substances into and out of a cell.","The membrane makes energy for the cell.",misconception
+"A selectively permeable cell membrane controls movement of substances into and out of a cell.","It stores the cell's DNA and controls genes.",misconception
+"A selectively permeable cell membrane controls movement of substances into and out of a cell.","It is completely open so every substance passes freely.",misconception
+"A selectively permeable cell membrane controls movement of substances into and out of a cell.","It produces food by photosynthesis in every organism.",misconception
+"Energy is not created or destroyed in an isolated system; it is transferred between stores.","Energy cannot be created or destroyed in an isolated system, only transferred between stores.",strong
+"Energy is not created or destroyed in an isolated system; it is transferred between stores.","The total energy stays constant even though it changes form.",strong
+"Energy is not created or destroyed in an isolated system; it is transferred between stores.","Energy is conserved: it moves from one store to another.",strong
+"Energy is not created or destroyed in an isolated system; it is transferred between stores.","The amount of energy overall remains the same in an isolated system.",strong
+"Energy is not created or destroyed in an isolated system; it is transferred between stores.","Energy changes form but the total is not lost.",developing
+"Energy is not created or destroyed in an isolated system; it is transferred between stores.","Energy moves around and can become less useful.",developing
+"Energy is not created or destroyed in an isolated system; it is transferred between stores.","It means energy is usually transferred in a system.",developing
+"Energy is not created or destroyed in an isolated system; it is transferred between stores.","Energy remains in the system but I am unsure about the stores.",developing
+"Energy is not created or destroyed in an isolated system; it is transferred between stores.","Energy disappears when it is used.",misconception
+"Energy is not created or destroyed in an isolated system; it is transferred between stores.","Energy is made from nothing whenever an object speeds up.",misconception
+"Energy is not created or destroyed in an isolated system; it is transferred between stores.","The total energy always increases in an isolated system.",misconception
+"Energy is not created or destroyed in an isolated system; it is destroyed by friction.","The total energy is zero after a transfer.",misconception
+"For equally likely outcomes, probability is favourable outcomes divided by total possible outcomes.","Probability equals the number of favourable outcomes divided by all equally likely outcomes.",strong
+"For equally likely outcomes, probability is favourable outcomes divided by total possible outcomes.","It is a ratio of successful outcomes to the total possible outcomes.",strong
+"For equally likely outcomes, probability is favourable cases over all possible cases.","Count the outcomes we want and divide by the total number of equally likely outcomes.",strong
+"For equally likely outcomes, probability is favourable outcomes divided by total possible outcomes.","It measures how likely something is using favourable and total outcomes.",strong
+"For equally likely outcomes, probability is favourable outcomes divided by total possible outcomes.","It is about the chance of an event happening.",developing
+"For equally likely outcomes, probability is favourable outcomes divided by total possible outcomes.","We compare the outcomes we want with all outcomes.",developing
+"For equally likely outcomes, probability is favourable outcomes divided by total possible outcomes.","It is a fraction for chance, but I forget the calculation.",developing
+"For equally likely outcomes, probability is favourable outcomes divided by total possible outcomes.","It tells us whether an event is possible.",developing
+"For equally likely outcomes, probability is favourable outcomes divided by total possible outcomes.","Probability is favourable outcomes multiplied by total outcomes.",misconception
+"For equally likely outcomes, probability is favourable outcomes divided by total possible outcomes.","It is always one half.",misconception
+"For equally likely outcomes, probability is the ratio of favourable to total outcomes.","The denominator is only the favourable outcomes.",misconception
+"For equally likely outcomes, probability is favourable outcomes divided by total possible outcomes.","Probability is the number of impossible outcomes.",misconception
+"An algorithm is a finite, ordered set of unambiguous instructions for solving a problem.","An algorithm is a finite sequence of clear steps that solves a problem.",strong
+"An algorithm is a finite, ordered set of unambiguous instructions for solving a problem.","It is an ordered procedure with instructions that eventually finishes.",strong
+"An algorithm is a finite, ordered set of unambiguous instructions for solving a problem.","A clear set of steps to complete a task, not tied to one programming language.",strong
+"An algorithm is a finite, ordered set of unambiguous instructions for solving a problem.","It is a precise procedure for solving a problem.",strong
+"An algorithm is a finite, ordered set of unambiguous instructions for solving a problem.","It is a set of instructions for a computer.",developing
+"An algorithm is a finite, ordered set of unambiguous instructions for solving a problem.","It tells you what steps to follow.",developing
+"An algorithm is a finite, ordered set of unambiguous instructions for solving a problem.","It is a way of doing a task in order.",developing
+"An algorithm is a finite, ordered set of unambiguous instructions for solving a problem.","It is used in coding to solve things.",developing
+"An algorithm is a finite, ordered set of unambiguous instructions for solving a problem.","An algorithm is a programming language like Python.",misconception
+"An algorithm is a finite, ordered set of unambiguous instructions for solving a problem.","It must run forever to solve difficult tasks.",misconception
+"An algorithm is a finite, ordered set of unambiguous instructions for solving a problem.","It is a computer screen where code is displayed.",misconception
+"An algorithm is a finite, ordered set of unambiguous instructions for solving a problem.","It is hardware that stores information.",misconception
+"Historical corroboration compares independent sources to identify agreement, contradiction and stronger interpretations.","Corroboration means comparing independent sources to see where they agree or disagree.",strong
+"Historical corroboration compares independent sources to identify agreement, contradiction and stronger interpretations.","We test an account by checking it against other evidence.",strong
+"Historical corroboration compares independent sources to identify agreement, contradiction and stronger interpretations.","It is comparing different records to strengthen or challenge an interpretation.",strong
+"Historical corroboration compares independent sources to identify agreement, contradiction and stronger interpretations.","Independent evidence is compared for agreement and conflict.",strong
+"Historical corroboration compares independent sources to identify agreement, contradiction and stronger interpretations.","It means looking at more than one source.",developing
+"Historical corroboration compares independent sources to identify agreement, contradiction and stronger interpretations.","We check whether different accounts say similar things.",developing
+"Historical corroboration compares independent sources to identify agreement, contradiction and stronger interpretations.","It uses other sources to check a story.",developing
+"Historical corroboration compares independent sources to identify agreement, contradiction and stronger interpretations.","It is a way to research historical information.",developing
+"Historical corroboration compares independent sources to identify agreement, contradiction and stronger interpretations.","It means ignoring sources that disagree with each other.",misconception
+"Historical corroboration compares independent sources to identify agreement, contradiction and stronger interpretations.","The oldest source is automatically the most accurate.",misconception
+"Historical corroboration compares independent sources to identify agreement, contradiction and stronger interpretations.","It means choosing the source with the most dramatic story.",misconception
+"Historical corroboration compares independent sources to identify agreement, contradiction and stronger interpretations.","It proves that every source tells exactly the same story.",misconception
+"A strong argument connects a claim, relevant evidence and reasoning that explains the link.","A claim states a position, evidence supports it, and reasoning explains why the evidence supports the claim.",strong
+"A strong argument connects a claim, relevant evidence and reasoning that explains the link.","The claim is the point, evidence gives support, and reasoning connects the support to the point.",strong
+"A strong argument connects a claim, relevant evidence and reasoning that explains the link.","Evidence is relevant information and reasoning explains its importance to the claim.",strong
+"A strong argument connects a claim, relevant evidence and reasoning that explains the link.","An argument needs a position, proof and an explanation of how they connect.",strong
+"A strong argument connects a claim, relevant evidence and reasoning that explains the link.","A claim needs evidence to make it convincing.",developing
+"A strong argument connects a claim, relevant evidence and reasoning that explains the link.","Evidence gives examples for the argument.",developing
+"A strong argument connects a claim, relevant evidence and reasoning that explains the link.","Reasoning explains the argument a little.",developing
+"A strong argument connects a claim, relevant evidence and reasoning that explains the link.","A claim is what the writer thinks and evidence is information.",developing
+"A strong argument connects a claim, relevant evidence and reasoning that explains the link.","Evidence is the writer's opinion and does not need checking.",misconception
+"A strong argument connects a claim, relevant evidence and reasoning that explains the link.","Reasoning is just repeating the claim without explanation.",misconception
+"A strong argument connects a claim, relevant evidence and reasoning that explains the link.","A claim is always a fact that nobody can disagree with.",misconception
+"A strong argument connects a claim, relevant evidence and reasoning that explains the link.","An argument is strongest when it has no evidence.",misconception
