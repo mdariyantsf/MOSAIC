@@ -1,1 +1,11 @@
-
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.streamlit/secrets.toml
+user_data/
+data/*.joblib
+.DS_Store
+*.joblib
+user_data/
