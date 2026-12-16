@@ -1,1 +1,72 @@
-
+{
+  "holdout_evaluation": {
+    "examples": 72,
+    "train_examples": 54,
+    "test_examples": 18,
+    "accuracy": 0.4444444444444444,
+    "macro_f1": 0.44172494172494176,
+    "labels": [
+      "strong",
+      "developing",
+      "misconception"
+    ],
+    "classification_report": {
+      "strong": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 6.0
+      },
+      "developing": {
+        "precision": 0.4,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.36363636363636365,
+        "support": 6.0
+      },
+      "misconception": {
+        "precision": 0.42857142857142855,
+        "recall": 0.5,
+        "f1-score": 0.46153846153846156,
+        "support": 6.0
+      },
+      "accuracy": 0.4444444444444444,
+      "macro avg": {
+        "precision": 0.44285714285714284,
+        "recall": 0.4444444444444444,
+        "f1-score": 0.44172494172494176,
+        "support": 18.0
+      },
+      "weighted avg": {
+        "precision": 0.44285714285714284,
+        "recall": 0.4444444444444444,
+        "f1-score": 0.4417249417249417,
+        "support": 18.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        3,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ]
+  },
+  "baseline_comparison": {
+    "examples": 72,
+    "test_examples": 18,
+    "model_accuracy": 0.4444444444444444,
+    "model_macro_f1": 0.44172494172494176,
+    "baseline_accuracy": 0.3888888888888889,
+    "baseline_macro_f1": 0.37142857142857144
+  }
+}
