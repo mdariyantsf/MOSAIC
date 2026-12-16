@@ -1,1 +1,14 @@
+[project]
+name = "mosaic-learning-intelligence"
+version = "1.0.0"
+description = "A local-first adaptive learning and response-diagnosis prototype"
+requires-python = ">=3.10"
 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
