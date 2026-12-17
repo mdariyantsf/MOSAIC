@@ -56,7 +56,7 @@ with st.sidebar:
         st.warning("Use only letters, numbers, hyphens or underscores in this ID.")
     st.caption("No account, API key or cloud AI service is required.")
     st.divider()
-    st.caption("Created by Md. Ariyan Tausif · Ryze Hacks 2026")
+    st.caption("Created by Md. Ariyan Tausif")
 
 st.markdown('<div class="hero"><div class="eyebrow">LEARNING THAT CONNECTS THE DOTS</div><h1>MOSAIC</h1><p>Move beyond memorising answers. Build a connected picture of what you understand, where your reasoning is fragile, and what to practise next.</p></div>', unsafe_allow_html=True)
 
